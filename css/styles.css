@@ -216,15 +216,6 @@ h3 { font-size: 22px; font-weight: 600; }
 .store-badge:hover { transform: translateY(2px); }
 .store-badge img { display: block; height: 56px; width: auto; }
 
-/* Our own placeholder while the iOS app is not on the App Store: never Apple's badge, greyed or otherwise */
-.store-soon {
-  display: inline-flex; align-items: center; height: 56px; padding: 0 22px;
-  border: 2px dashed currentColor; border-radius: 10px;
-  font-family: var(--font-display); font-weight: 600; font-size: 17px;
-  color: #b9b6c0; cursor: default; user-select: none;
-}
-.modal-actions .store-soon { color: #66626f; }
-
 /* Footer */
 .site-footer {
   background: var(--ink); color: #b9b6c0; text-align: center;
